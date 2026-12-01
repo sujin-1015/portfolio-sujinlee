@@ -50,8 +50,8 @@ AI 직무를 준비하며 매일 여러 매체를 돌아다니며 뉴스를 읽�
 ## 2. 대시보드
 
 <figure class="figure--wide">
-  <img src="{{ '/assets/images/projects/13-ai-news-dashboard/img-02-dashboard.jpg' | relative_url }}" alt="AI 뉴스 대시보드 메인 화면. 왼쪽 사이드바에 기간, 핵심 이슈 순위, 주제, 기업, 매체 필터가 있고, 상단에 업종 탭, 본문에 'AI 에이전트' 이슈로 걸러진 기사 카드와 요약이 표시됨">
-  <figcaption>메인 화면 — 핵심 이슈 'AI 에이전트'로 필터링한 결과</figcaption>
+  <img src="{{ '/assets/images/projects/13-ai-news-dashboard/img-02-dashboard.jpg' | relative_url }}" alt="금융 업종 탭을 선택한 대시보드. 왼쪽에 코스피·금리 등 금융 핵심 이슈 순위와 KB금융·신한금융 등 기업 순위, 본문에 금융 기사 카드와 핵심 문장 요약, 같은 기사 묶음(외 2건)이 표시됨">
+  <figcaption>업종 탭 '금융' — 핵심 이슈와 기업 순위도 선택한 업종 기준으로 바뀜</figcaption>
 </figure>
 
 - **업종 탭**(금융·IT·제조·공공·기타)과 **주제·기업·매체·기간 필터**를 조합하고, 적용된 필터는 칩으로 보여 하나씩 해제
