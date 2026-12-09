@@ -1,6 +1,6 @@
 ---
 title: "AWS 서버리스 기반 AI 뉴스 수집·분류 대시보드 구축"
-period: "2026/11/25 → 2026/11/28"
+period: "2026/11/25 → 2026/12/06"
 order: 3
 cover: "/assets/images/projects/13-ai-news-dashboard/cover.jpg"
 field: ["AI", "클라우드", "뉴스", "기업"]
